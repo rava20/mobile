@@ -1,0 +1,76 @@
+Flutter crash report.
+Please report a bug at https://github.com/flutter/flutter/issues.
+
+## command
+
+flutter run
+
+## exception
+
+StateError: Bad state: No element
+
+```
+```
+
+## flutter doctor
+
+```
+[32m[✓][39m Flutter (Channel stable, 3.35.3, on Microsoft Windows [Version 10.0.26100.6584], locale en-ID) [533ms]
+    [32m•[39m Flutter version 3.35.3 on channel stable at D:\download chrome\flutter_windows_3.35.3-stable\flutter
+    [32m•[39m Upstream repository https://github.com/flutter/flutter.git
+    [32m•[39m Framework revision a402d9a437 (9 days ago), 2025-09-03 14:54:31 -0700
+    [32m•[39m Engine revision ddf47dd3ff
+    [32m•[39m Dart version 3.9.2
+    [32m•[39m DevTools version 2.48.0
+    [32m•[39m Feature flags: enable-web, enable-linux-desktop, enable-macos-desktop, enable-windows-desktop,
+      enable-android, enable-ios, cli-animations, enable-lldb-debugging
+
+[32m[✓][39m Windows Version (11 Home Single Language 64-bit, 24H2, 2009) [1,189ms]
+
+[32m[✓][39m Android toolchain - develop for Android devices (Android SDK version 36.1.0-rc1) [182.5s]
+    [32m•[39m Android SDK at C:\Users\ACER\AppData\Local\Android\sdk
+    [32m•[39m Emulator version 36.1.9.0 (build_id 13823996) (CL:N/A)
+    [32m•[39m Platform android-36, build-tools 36.1.0-rc1
+    [32m•[39m Java binary at: D:\download chrome\New folder\jbr\bin\java
+      This is the JDK bundled with the latest Android Studio installation on this machine.
+      To manually set the JDK path, use: `flutter config --jdk-dir="path/to/jdk"`.
+    [32m•[39m Java version OpenJDK Runtime Environment (build 21.0.7+-13880790-b1038.58)
+    [32m•[39m All Android licenses accepted.
+
+[32m[✓][39m Chrome - develop for the web [299ms]
+    [32m•[39m Chrome at C:\Program Files\Google\Chrome\Application\chrome.exe
+
+[33m[!][39m Visual Studio - develop Windows apps (Visual Studio Community 2022 17.13.2) [298ms]
+    [32m•[39m Visual Studio at C:\Program Files\Microsoft Visual Studio\2022\Community
+    [32m•[39m Visual Studio Community 2022 version 17.13.35825.156
+    [31m✗[39m Visual Studio is missing necessary components. Please re-run the Visual Studio installer
+      for the "Desktop development with C++" workload, and include these components:
+        MSVC v142 - VS 2019 C++ x64/x86 build tools
+         - If there are multiple build tool versions available, install the latest
+        C++ CMake tools for Windows
+        Windows 10 SDK
+
+[32m[✓][39m Android Studio (version 2025.1.3) [6ms]
+    [32m•[39m Android Studio at D:\download chrome\New folder
+    [32m•[39m Flutter plugin can be installed from:
+      🔨 https://plugins.jetbrains.com/plugin/9212-flutter
+    [32m•[39m Dart plugin can be installed from:
+      🔨 https://plugins.jetbrains.com/plugin/6351-dart
+    [32m•[39m Java version OpenJDK Runtime Environment (build 21.0.7+-13880790-b1038.58)
+
+[32m[✓][39m VS Code (version 1.103.2) [4ms]
+    [32m•[39m VS Code at C:\Users\ACER\AppData\Local\Programs\Microsoft VS Code
+    [32m•[39m Flutter extension version 3.118.0
+
+[32m[✓][39m Connected device (3 available) [107ms]
+    [32m•[39m Windows (desktop) • windows • windows-x64    • Microsoft Windows [Version 10.0.26100.6584]
+    [32m•[39m Chrome (web)      • chrome  • web-javascript • Google Chrome 139.0.7258.155
+    [32m•[39m Edge (web)        • edge    • web-javascript • Microsoft Edge 140.0.3485.54
+
+[33m[!][39m Network resources [21.8s]
+    [31m✗[39m A network error occurred while checking "https://maven.google.com/": The semaphore timeout
+      period has expired.
+
+
+[33m![39m Doctor found issues in 2 categories.
+```
